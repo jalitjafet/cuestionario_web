@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Instalación de Plataforma Web Multiplataforma</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#f5f7fa;color:#333;overflow-x:hidden}
+
+header{
+background:#0b1f3a;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:#fff
+}
+
+header h1{font-size:22px}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 8%;
+background:linear-gradient(135deg,#0b1f3a,#0d6efd);
+color:#fff;
+flex-wrap:wrap
+}
+
+.hero-text{max-width:500px}
+
+.hero-text h2{font-size:38px;margin-bottom:20px}
+
+.hero img{
+max-width:400px;
+width:100%;
+}
+
+.section{
+padding:70px 8%;
+text-align:center
+}
+
+.container{
+max-width:1100px;
+margin:auto
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px
+}
+
+.card{
+background:#fff;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s
+}
+
+.card:hover{
+transform:translateY(-5px)
+}
+
+.card h4{
+color:#0d6efd;
+margin-bottom:10px
+}
+
+.card img{
+max-width:100px;
+margin-bottom:15px;
+}
+
+.info-section{
+padding:80px 8%;
+background:#ffffff
+}
+
+.info-section h3{
+color:#0d6efd;
+margin-bottom:20px
+}
+
+.info-section p{
+line-height:1.7;
+margin-bottom:15px;
+text-align:justify
+}
+
+footer{
+background:#09172b;
+color:#ccc;
+text-align:center;
+padding:20px;
+font-size:14px
+}
+
+@media(max-width:768px){
+.hero{flex-direction:column;text-align:center}
+.hero img{margin-top:30px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Instalación de Plataforma Web Multiplataforma</h1>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h2>Implementación en Diferentes Entornos</h2>
+<p>
+La instalación de una plataforma web requiere considerar diversos componentes:
+sistemas operativos, servidores web, lenguajes de programación, bases de datos
+y la integración con la web. Cada uno cumple un papel esencial para garantizar
+el correcto funcionamiento en entornos multiplataforma.
+</p>
+</div>
+
+<!-- Imagen cambiada por una computadora -->
+<img src="https://img.icons8.com/color/452/computer.png" alt="Computadora">
+</section>
+
+
+<section class="section">
+<div class="container">
+
+<h2>Sistemas Operativos</h2>
+
+<div class="grid">
+
+<div class="card">
+<h4>Linux</h4>
+<img src="https://img.icons8.com/color/452/linux.png" alt="Linux">
+<p>
+Es el sistema operativo más utilizado en servidores web por su estabilidad,
+seguridad y flexibilidad. Distribuciones como Ubuntu Server y CentOS son muy
+populares en entornos de producción.
+</p>
+</div>
+
+<div class="card">
+<h4>Windows Server</h4>
+<img src="https://img.icons8.com/color/452/windows-server.png" alt="Windows Server">
+<p>
+Ofrece integración con tecnologías de Microsoft como IIS y SQL Server.
+Es ideal para empresas que ya trabajan con entornos Windows.
+</p>
+</div>
+
+<div class="card">
+<h4>macOS</h4>
+<img src="https://img.icons8.com/color/452/mac-logo.png" alt="macOS">
+<p>
+Aunque menos común en servidores, macOS se utiliza en entornos de desarrollo
+por su compatibilidad con herramientas modernas y facilidad de uso.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+
+<h2>Servidor Web</h2>
+
+<div class="grid">
+
+<div class="card">
+<h4>Apache</h4>
+<img src="https://img.icons8.com/color/452/apache.png" alt="Apache">
+<p>
+Uno de los servidores web más utilizados en el mundo. Ofrece gran flexibilidad
+y soporte para múltiples lenguajes de programación.
+</p>
+</div>
+
+<div class="card">
+<h4>Nginx</h4>
+<img src="https://img.icons8.com/color/452/nginx.png" alt="Nginx">
+<p>
+Destacado por su alto rendimiento y bajo consumo de recursos. Es ideal para
+aplicaciones modernas y sitios con gran tráfico.
+</p>
+</div>
+
+<div class="card">
+<h4>IIS</h4>
+<img src="https://img.icons8.com/color/452/windows-10.png" alt="IIS">
+<p>
+El servidor web de Microsoft, integrado en Windows Server, con soporte para
+ASP.NET y otras tecnologías de la compañía.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+
+<h2>Lenguaje de Programación</h2>
+
+<div class="grid">
+
+<div class="card">
+<h4>PHP</h4>
+<img src="https://img.icons8.com/officel/452/php-logo.png" alt="PHP">
+<p>
+Lenguaje muy popular para aplicaciones web dinámicas, ampliamente soportado
+por servidores como Apache y Nginx.
+</p>
+</div>
+
+<div class="card">
+<h4>Python</h4>
+<img src="https://img.icons8.com/color/452/python.png" alt="Python">
+<p>
+Con frameworks como Django y Flask, permite desarrollar aplicaciones web
+robustas y escalables.
+</p>
+</div>
+
+<div class="card">
+<h4>JavaScript (Node.js)</h4>
+<img src="https://img.icons8.com/color/452/nodejs.png" alt="Node.js">
+<p>
+Permite ejecutar JavaScript en el servidor, ofreciendo aplicaciones rápidas
+y en tiempo real.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+
+<h2>DBMS (Sistema de Gestión de Bases de Datos)</h2>
+
+<div class="grid">
+
+<div class="card">
+<h4>MySQL</h4>
+<img src="https://img.icons8.com/color/452/mysql-logo.png" alt="MySQL">
+<p>
+Uno de los sistemas más utilizados en aplicaciones web, especialmente en
+plataformas como WordPress y tiendas en línea.
+</p>
+</div>
+
+<div class="card">
+<h4>PostgreSQL</h4>
+<img src="https://img.icons8.com/color/452/postgreesql.png" alt="PostgreSQL">
+<p>
+Reconocido por su robustez y soporte para operaciones avanzadas. Ideal para
+aplicaciones empresariales.
+</p>
+</div>
+
+<div class="card">
+<h4>SQL Server</h4>
+<img src="https://img.icons8.com/color/452/microsoft-sql-server.png" alt="Microsoft SQL Server">
+<p>
+El sistema de Microsoft, integrado con Windows Server y utilizado en
+aplicaciones corporativas. Ofrece herramientas avanzadas para la gestión
+y seguridad de datos en entornos empresariales.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+
+<h2>Video Explicativo</h2>
+
+<p style="margin-top:15px">
+En el siguiente video se explica cómo instalar y configurar una plataforma web
+en diferentes sistemas operativos, servidores y bases de datos.
+</p>
+
+<div style="margin-top:30px;display:flex;justify-content:center;">
+<iframe width="700" height="400"
+src="https://www.youtube.com/embed/3QhU9jd03a0"
+title="Instalación de Plataforma Web Multiplataforma"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen>
+</iframe>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>Proyecto académico | Instalación de Plataforma Web Multiplataforma</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lenguajes de Programación Web y DBMS</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+body{background:#f5f7fa;color:#333;overflow-x:hidden}
+
+header{
+background:#0b1f3a;
+padding:15px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+color:#fff
+}
+
+header h1{font-size:22px}
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 8%;
+background:linear-gradient(135deg,#0b1f3a,#0d6efd);
+color:#fff;
+flex-wrap:wrap
+}
+
+.hero-text{max-width:500px}
+
+.hero-text h2{font-size:38px;margin-bottom:20px}
+
+.hero img{
+max-width:400px;
+width:100%;
+}
+
+.section{
+padding:70px 8%;
+text-align:center
+}
+
+.container{
+max-width:1100px;
+margin:auto
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px
+}
+
+.card{
+background:#fff;
+padding:25px;
+border-radius:15px;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.3s
+}
+
+.card:hover{
+transform:translateY(-5px)
+}
+
+.card h4{
+color:#0d6efd;
+margin-bottom:10px
+}
+
+.info-section{
+padding:80px 8%;
+background:#ffffff
+}
+
+.info-section h3{
+color:#0d6efd;
+margin-bottom:20px
+}
+
+.info-section p{
+line-height:1.7;
+margin-bottom:15px;
+text-align:justify
+}
+
+footer{
+background:#09172b;
+color:#ccc;
+text-align:center;
+padding:20px;
+font-size:14px
+}
+
+@media(max-width:768px){
+.hero{flex-direction:column;text-align:center}
+.hero img{margin-top:30px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Lenguajes de Programación Web y DBMS</h1>
+</header>
+
+<section class="hero">
+<div class="hero-text">
+<h2>Tecnologías que impulsan el desarrollo web</h2>
+<p>
+Los lenguajes de programación web y los sistemas de gestión de bases de datos
+(DBMS) permiten crear aplicaciones modernas, dinámicas e interactivas que
+funcionan a través de internet.
+</p>
+</div>
+
+<img src="https://cdn-icons-png.flaticon.com/512/2721/2721297.png">
+</section>
+
+
+<section class="section">
+<div class="container">
+
+<h2>Lenguajes de Programación Web</h2>
+
+<div class="grid">
+
+<div class="card">
+<h4>HTML</h4>
+<p>
+HTML es el lenguaje de marcado que se utiliza para estructurar el contenido
+de las páginas web. Permite definir títulos, párrafos, imágenes, enlaces
+y otros elementos que forman la base de cualquier sitio web.
+</p>
+</div>
+
+<div class="card">
+<h4>CSS</h4>
+<p>
+CSS se utiliza para dar estilo y diseño a las páginas web. Permite modificar
+colores, fuentes, tamaños, espacios y la apariencia visual de los elementos
+para crear sitios modernos y atractivos.
+</p>
+</div>
+
+<div class="card">
+<h4>JavaScript</h4>
+<p>
+JavaScript permite agregar interactividad a las páginas web. Con este
+lenguaje se pueden crear animaciones, validación de formularios, menús
+dinámicos y aplicaciones web complejas.
+</p>
+</div>
+
+<div class="card">
+<h4>PHP</h4>
+<p>
+PHP es un lenguaje de programación del lado del servidor muy utilizado
+para desarrollar aplicaciones web dinámicas. Permite procesar datos,
+manejar sesiones y conectarse con bases de datos.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+
+<section class="info-section">
+<div class="container">
+
+<h3>¿Qué es un DBMS?</h3>
+
+<p>
+Un DBMS (Database Management System o Sistema de Gestión de Bases de Datos)
+es un software que permite crear, administrar y manipular bases de datos.
+Estos sistemas ayudan a almacenar grandes cantidades de información de
+manera organizada y segura.
+</p>
+
+<p>
+Los DBMS permiten realizar operaciones como insertar, modificar, eliminar
+y consultar datos utilizando el lenguaje SQL (Structured Query Language).
+Gracias a ellos es posible gestionar información de usuarios, productos,
+ventas, registros y cualquier tipo de datos necesarios para una aplicación.
+</p>
+
+<p>
+Algunos de los sistemas de gestión de bases de datos más utilizados son
+MySQL, PostgreSQL, Oracle Database y Microsoft SQL Server.
+</p>
+
+</div>
+</section>
+
+
+<section class="section">
+<div class="container">
+
+<h2>Importancia en el Desarrollo Web</h2>
+
+<div class="grid">
+
+<div class="card">
+<h4>Gestión de Información</h4>
+<p>
+Los DBMS permiten almacenar información de manera estructurada para que
+las aplicaciones web puedan consultarla rápidamente.
+</p>
+</div>
+
+<div class="card">
+<h4>Aplicaciones Dinámicas</h4>
+<p>
+La combinación de lenguajes web y bases de datos permite crear sistemas
+interactivos como tiendas en línea, redes sociales o sistemas escolares.
+</p>
+</div>
+
+<div class="card">
+<h4>Seguridad de Datos</h4>
+<p>
+Los sistemas de bases de datos incluyen mecanismos de seguridad que
+protegen la información contra accesos no autorizados.
+</p>
+</div>
+
+<div class="card">
+<h4>Escalabilidad</h4>
+<p>
+Las aplicaciones web modernas pueden crecer y manejar miles de usuarios
+gracias a la integración entre lenguajes de programación y DBMS.
+</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<section class="section">
+<div class="container">
+
+<h2>Video Explicativo</h2>
+
+<p style="margin-top:15px">
+En el siguiente video se explica de forma sencilla qué son los lenguajes de programación web
+y cómo funcionan los sistemas de gestión de bases de datos (DBMS) dentro de una aplicación web.
+</p>
+
+<div style="margin-top:30px;display:flex;justify-content:center;">
+<iframe width="700" height="400"
+src="https://www.youtube.com/embed/8cSo0ijtkzU"
+title="Lenguajes de programación web y DBMS"
+frameborder="0"
+allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+allowfullscreen>
+</iframe>
+</div>
+
+</div>
+</section>
+<footer>
+<p>Proyecto académico | Lenguajes de Programación Web y DBMS</p>
+</footer>
+
+</body>
+</html>
